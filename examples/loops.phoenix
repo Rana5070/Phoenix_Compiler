@@ -1,0 +1,29 @@
+// Demonstrates FOR, WHILE, and DO-WHILE loops
+
+START Phoenix
+
+NUM sum = 0
+FOR (NUM i = 1; i <= 5; i = i + 1) {
+    IF i == 3 {
+        CONTINUE
+    }
+    sum += i
+}
+SHOW sum
+
+NUM count = 3
+WHILE count > 0 {
+    SHOW count
+    count -= 1
+}
+
+NUM tries = 0
+DO {
+    tries += 1
+    IF tries == 2 {
+        BREAK
+    }
+} WHILE tries < 5
+SHOW tries
+
+STOP

@@ -1,0 +1,19 @@
+// Demonstrates array declaration, initialization, indexing, and INPUT/SHOW
+
+START Phoenix
+
+ARRAY NUM numbers[5]
+numbers[0] = 10
+numbers[1] = 20
+
+ARRAY NUM primes[3] = {2, 3, 5}
+ARRAY CHAR vowels[] = {'a', 'e', 'i', 'o', 'u'}
+
+NUM idx = 0
+INPUT numbers[2]
+
+SHOW numbers[0] + numbers[2]
+SHOW primes[idx]
+SHOW vowels[0]
+
+STOP

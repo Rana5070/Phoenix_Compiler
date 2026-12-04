@@ -1,0 +1,25 @@
+// Basic Phoenix program demonstrating variables, types, and conditionals
+
+FUNCTION NUM add(NUM a, NUM b) {
+    RETURN a + b
+}
+
+START Phoenix
+
+NUM age = 20
+FLOAT price = 25.50
+CHAR grade = 'A'
+TEXT name = "Hamad"
+BOOL passed = TRUE
+
+IF age >= 18 AND passed {
+    SHOW "Eligible"
+}
+ELSE {
+    SHOW "Not Eligible"
+}
+
+NUM result = add(10, 20)
+SHOW result
+
+STOP

@@ -1,0 +1,93 @@
+// Complete demonstration of all Phoenix language features and compiler optimizations
+
+NUM globalBonus = 5
+
+// Overloaded functions (same name, different parameter types)
+FUNCTION NUM computeScore(NUM base, NUM extra) {
+    RETURN base + extra + globalBonus
+}
+
+FUNCTION FLOAT computeScore(FLOAT base, FLOAT extra) {
+    RETURN base + extra
+}
+
+FUNCTION VOID printHeader(TEXT title) {
+    SHOW title
+    RETURN
+}
+
+START Phoenix
+
+// 1. All 5 data types
+NUM age = 20
+FLOAT gpa = 3.75
+CHAR grade = 'A'
+TEXT student = "Hamad"
+BOOL passed = TRUE
+
+// 2. Constant folding & CSE demonstration
+NUM folded = 10 + 20 * 2
+NUM part1 = (age + 5) * 2
+NUM part2 = (age + 5) + 0
+
+printHeader("=== PHOENIX COMPLETE DEMO ===")
+SHOW student
+SHOW grade
+SHOW gpa
+SHOW folded
+SHOW part1
+SHOW part2
+
+// 3. Conditionals (nested IF-ELSE)
+IF age >= 18 AND passed {
+    IF gpa >= 3.5 {
+        SHOW "Honors Adult"
+    } ELSE {
+        SHOW "Regular Adult"
+    }
+} ELSE {
+    SHOW "Not Eligible"
+}
+
+// 4. Switch-Case with Default
+NUM menuOption = 2
+SWITCH menuOption {
+    CASE 1:
+        SHOW "Option One"
+        BREAK
+    CASE 2:
+        SHOW "Option Two"
+        BREAK
+    DEFAULT:
+        SHOW "Unknown Option"
+}
+
+// 5. Arrays (declaration, initialization, indexing)
+ARRAY NUM scores[4] = {10, 20, 30, 40}
+scores[1] += 5
+SHOW scores[1]
+
+// 6. FOR, WHILE, and DO-WHILE loops
+NUM total = 0
+FOR (NUM i = 0; i < 4; i += 1) {
+    total += scores[i]
+}
+SHOW total
+
+NUM countdown = 2
+WHILE countdown > 0 {
+    SHOW countdown
+    countdown -= 1
+}
+
+NUM doCounter = 0
+DO {
+    doCounter += 1
+} WHILE doCounter < 2
+SHOW doCounter
+
+// 7. Overloaded function calls
+SHOW computeScore(15, 10)
+SHOW computeScore(1.5, 2.25)
+
+STOP

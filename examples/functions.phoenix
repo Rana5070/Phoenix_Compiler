@@ -1,0 +1,26 @@
+// Demonstrates functions, VOID return, and function overloading
+
+NUM globalFactor = 2
+
+FUNCTION NUM add(NUM a, NUM b) {
+    RETURN a + b
+}
+
+FUNCTION FLOAT add(FLOAT a, FLOAT b) {
+    RETURN a + b
+}
+
+FUNCTION VOID printBanner(TEXT title) {
+    SHOW title
+    RETURN
+}
+
+START Phoenix
+
+printBanner("Phoenix Functions Demo")
+NUM intSum = add(10, 20) * globalFactor
+FLOAT floatSum = add(1.5, 2.5)
+SHOW intSum
+SHOW floatSum
+
+STOP

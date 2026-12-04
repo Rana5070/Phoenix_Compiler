@@ -1,0 +1,32 @@
+// Demonstrates IF, ELSE IF, nested IF, and SWITCH-CASE
+
+START Phoenix
+
+NUM marks = 82
+BOOL hasBonus = TRUE
+
+IF marks >= 50 {
+    IF marks >= 80 AND hasBonus {
+        SHOW "Grade A"
+    }
+    ELSE {
+        SHOW "Grade B"
+    }
+}
+ELSE {
+    SHOW "Fail"
+}
+
+NUM choice = 2
+SWITCH choice {
+    CASE 1:
+        SHOW "First"
+        BREAK
+    CASE 2:
+        SHOW "Second"
+        BREAK
+    DEFAULT:
+        SHOW "Invalid"
+}
+
+STOP
